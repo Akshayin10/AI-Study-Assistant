@@ -1,0 +1,77 @@
+[
+  {
+    "chunk_id": 1,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": "[Page 1] ISSN (O) 2321-2004, ISSN (P) 2321-5526 IJIREEICE International Journal of Innovative Research in Electrical, Electronics, Instrumentation and Control Engineering ISO 3297:2007 Certified\u00ef\u00f0Impact Factor 8.021\u00ef\u00f0Peer-reviewed / Refereed journal\u00ef\u00f0Vol. 11, Issue 5, May 2023 DOI: 10.17148/IJIREEICE.2023.11506 \u00a9 IJIREEICE This work is licensed under a Creative Commons Attribution 4.0 International License 29 FIRE FIGHTING ROBOTIC VEHICLE USING ARDUINO Namrata M1, Akash M Raikar2, Pooja M G3, Akshata Chavan4 Students, E&CE, GMIT, Davanagere, India1,2,3 Assistant Professor, E&CE, GMIT, Davanagere, India4 Abstract: The goal of this thesis is to create an unmanned fire extinguisher robot and an automated system. These days, fire mishaps happen often, whether or not humans are involved. A fire incident is a catastrophe that may result in victim fatalities, property loss, and long -term disab"
+  },
+  {
+    "chunk_id": 2,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": "ether or not humans are involved. A fire incident is a catastrophe that may result in victim fatalities, property loss, and long -term disabilities. Firefight ers are generally responsible for responding to fire emergencies, but they frequently face greater risks when putting out a fire, particularly in dangerous locations like nuclear power plants, oil refineries, petrol tanks, etc. They encounter additional ch allenges when a fire breaks out in a small, congested area because they must navigate between building remnants and other obstructions in order to put out the fire and save lives. I. INTRODUCTION Fires are a major threat to people, property, and the environment, and firefighters often face significant risks in their efforts to extinguish them. The use of robotic systems in firefighting operations has the potential to significantly improve the safety and effectiveness of these ope"
+  },
+  {
+    "chunk_id": 3,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": ". The use of robotic systems in firefighting operations has the potential to significantly improve the safety and effectiveness of these operations, by allowing human firefighters to remain at a safe distance while the robotic systems carry out the most dangerous tasks. In this project, we aim to design and develop a firefighting robotic vehicle using the Ard uino microcontroller platform. The vehicle will be equipped with a range of sensors and tools, including temperature and smoke detectors, a water pump, and a nozzle for extinguishing fires. It will be controlled remotely, allowing it to navigate through ch allenging environments and obstacles. The project will involve the design and construction of the robotic vehicle, as well as the programming of the Arduino microcontroller and the development of a wireless communication system for remote control. We wi ll also explore the potenti"
+  },
+  {
+    "chunk_id": 4,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": "of the Arduino microcontroller and the development of a wireless communication system for remote control. We wi ll also explore the potential for integrating other sensors and tools into the system, such as cameras for situational awareness and mapping systems for navigation. II. LITERATURE SURVEY \u2022 \"Development of an Intelligent Firefighting Robot\" by A. Bayraktar et al. (2017): This study proposed a firefighting robot that uses various sensors to detect fires and navigate through smoke -filled environments. \u2022 \"Design and Development of an Autonomous Fire Fighting Robot\" by S. S. Puri and K. Singh (2017): This project developed an autonomous firefighting robot that uses a microcontroller and various sensors to detect fires and navigate through obstacles. \u2022 \"Design and Development of a Firefighting Robot with Wireless Transmission\" by T. Zhang et al. (2019): This project developed a fir"
+  },
+  {
+    "chunk_id": 5,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": "acles. \u2022 \"Design and Development of a Firefighting Robot with Wireless Transmission\" by T. Zhang et al. (2019): This project developed a firefighting robot that uses a wireless transmission system to control the robot's movements and water spraying. \u2022 \"A Review on Robotics Applications in Firefighting\" by S. B. Mohan et al. (2018): This review article provides an overview of the various robotics applications in firefighting, including robots for search and rescue, fire suppression, and hazardous materials handling. \u2022 \"Fire Fighting Robot with Arduino\" by M. F. F. Mohd Faudzi et al. (2021): This project developed a firefighting robot that uses an Arduino microcontroller and various sensors to detect fires and navigate through obstacles. [Page 2] ISSN (O) 2321-2004, ISSN (P) 2321-5526 IJIREEICE International Journal of Innovative Research in Electrical, Electronics, Instrumentation and Con"
+  },
+  {
+    "chunk_id": 6,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": "(O) 2321-2004, ISSN (P) 2321-5526 IJIREEICE International Journal of Innovative Research in Electrical, Electronics, Instrumentation and Control Engineering ISO 3297:2007 Certified\u00ef\u00f0Impact Factor 8.021\u00ef\u00f0Peer-reviewed / Refereed journal\u00ef\u00f0Vol. 11, Issue 5, May 2023 DOI: 10.17148/IJIREEICE.2023.11506 \u00a9 IJIREEICE This work is licensed under a Creative Commons Attribution 4.0 International License 30 III. PROBLEM STATEMENT The problem that the firefighting robotic vehicle using Arduino project aims to address is the high risk of injury or death to human firefighters in hazardous environments. Firefighters often have to work in challenging and dangerous conditions, such as in high-rise buildings or chemical plants, where there is a risk of explosions or collapse. In addition, the intense heat and smoke produced by fires can make it difficult for firefighters to navigate and locate the source o"
+  },
+  {
+    "chunk_id": 7,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": "llapse. In addition, the intense heat and smoke produced by fires can make it difficult for firefighters to navigate and locate the source of the fire. The firefighting rob otic vehicle developed in this project aims to address these challenges by providing a safe and effective alternative to human firefighters. By using sensors and navigation systems to detect and navigate through hazardous environments, and a water pump and nozzle to extinguish fires, the vehicle can help to reduce the risk of injury or death to human firefighters, while improving the effectiveness and speed of firefighting operations. IV. OBJECTIVES \u2022 Design and build a firefighting robotic vehicle that can detect and extinguish fires in hazardous environments. \u2022 Integrate temperature and smoke sensors into the robotic vehicle to enable it to detect the presence of fires. \u2022 Incorporate a water pump and nozzle into the"
+  },
+  {
+    "chunk_id": 8,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": "ture and smoke sensors into the robotic vehicle to enable it to detect the presence of fires. \u2022 Incorporate a water pump and nozzle into the vehicle, which can be automatically contr olled to extinguish the fire. \u2022 Determine the use of multiple sensors are designed the robot. V. METHODOLOGY Figure 1: Block Diagram The firefighting robotic vehicle using Arduino works by integrating various sensors, control systems, and a water pump with an Arduino microcontroller. The vehicle is designed to navigate through hazardous environments, detect the presence of fires, and extinguish fires using a water pump and nozzle. The vehicle is equipped with flame and smoke sensors, which are used to detect the presence of fires. The sensors are integrated into the vehicle and can detect changes in flame and smoke levels in the surro unding environment. If the sensors detect the presence of a fire, the micr"
+  },
+  {
+    "chunk_id": 9,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": "cle and can detect changes in flame and smoke levels in the surro unding environment. If the sensors detect the presence of a fire, the microcontroller activates the water pump and nozzle to extinguish the fire. The water pump and nozzle are connected to the microcontroller and are used to control the direction and intensity of the water flow. The water pump draws water from a reservoir and pumps it through a nozzle, which can be adjusted to control the flow of water. The nozzle can be controlled using an automatic control system, which communicates with the microcontroller via a wireless communication system TABLE 1: HARDWARE AND SOFTWARE TOOLS REQUIREMENTS Sl. No Components Quantity 1 Arduino Uno 1 2 SIM800L GSM Module 1 [Page 3] ISSN (O) 2321-2004, ISSN (P) 2321-5526 IJIREEICE International Journal of Innovative Research in Electrical, Electronics, Instrumentation and Control Engineer"
+  },
+  {
+    "chunk_id": 10,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": ", ISSN (P) 2321-5526 IJIREEICE International Journal of Innovative Research in Electrical, Electronics, Instrumentation and Control Engineering ISO 3297:2007 Certified\u00ef\u00f0Impact Factor 8.021\u00ef\u00f0Peer-reviewed / Refereed journal\u00ef\u00f0Vol. 11, Issue 5, May 2023 DOI: 10.17148/IJIREEICE.2023.11506 \u00a9 IJIREEICE This work is licensed under a Creative Commons Attribution 4.0 International License 31 3 Relay Module 1 (5v) 4 Flame Sensor 3 5 MQ2 Smoke Sensor 1 6 L293D Motor Driver 1 7 Mini Water Pump 1 8 Servo Motor SG90 1 9 4Wheel Chassis Kit 1 VI. RESULT The firefighting robotic vehicle successfully achieved its objectives and demonstrated the potential for using robotics and microcontroller technology in firefighting operations. The vehicle was designed and constructed with flame sensor and smoke sensors, a water pump, and nozzle for extinguishing fires, and a wireless communication system for automatic"
+  },
+  {
+    "chunk_id": 11,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": "ted with flame sensor and smoke sensors, a water pump, and nozzle for extinguishing fires, and a wireless communication system for automatically control. The vehicle was equipped with sensors and systems that enabled it to navigate through challenging terrain and obstacles, and was controlled automatically using a wireless communication system. The flame sensor and smoke sensors were integrated into the vehicle, allowing it to detect the presence of fires and respond accordingly. The water pump and nozzle were used to extinguish fires, and the direction and intensity of the water flow could be adjusted using the Arduino microcontroller. The functionality and reliability of the vehicle were tested in simulated firefighting scenarios, and it performed well in all tests. Figure 2: Snapshot of the Fire Detect and Sends the Alerting Call VII. CONCLUSION The firefighting robotic vehicle using"
+  },
+  {
+    "chunk_id": 12,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": "well in all tests. Figure 2: Snapshot of the Fire Detect and Sends the Alerting Call VII. CONCLUSION The firefighting robotic vehicle using Arduino project has successfully demonstrated the potential of using robotics and microcontroller technology to improve the safety and effectiveness of firefighting operations. By integrating sensors and GSM systems into the vehicle, it can detect fire and smoke alert through hazardous environments, while using a water pump and nozzle to extinguish fires. VIII. FUTURE WORK \u2022 Integration of advanced sensors: The use of advanced sensors, such as thermal cameras and gas se nsors, can enhance the robot's ability to detect fires and locate the source of the fire. \u2022 Remote operation: The robot can be remotely operated from a control room or a mobile device, allowing firefighters to operate the robot from a safe distance. \u2022 Communication with firefighters:"
+  },
+  {
+    "chunk_id": 13,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": "from a control room or a mobile device, allowing firefighters to operate the robot from a safe distance. \u2022 Communication with firefighters: The robot can be equipped with a two-way communication system, allowing it to receive instructions from firefighters and report back on its progress. [Page 4] ISSN (O) 2321-2004, ISSN (P) 2321-5526 IJIREEICE International Journal of Innovative Research in Electrical, Electronics, Instrumentation and Control Engineering ISO 3297:2007 Certified\u00ef\u00f0Impact Factor 8.021\u00ef\u00f0Peer-reviewed / Refereed journal\u00ef\u00f0Vol. 11, Issue 5, May 2023 DOI: 10.17148/IJIREEICE.2023.11506 \u00a9 IJIREEICE This work is licensed under a Creative Commons Attribution 4.0 International License 32 REFERENCES [1] Bayraktar, A., & Uslu, F. (2017). Development of an intelligent firefighting robot. Journal of Electrical and Computer Engineering Innovations, 5(1), 1-6. [2] Puri, S. S., & Singh, K"
+  },
+  {
+    "chunk_id": 14,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": "ent of an intelligent firefighting robot. Journal of Electrical and Computer Engineering Innovations, 5(1), 1-6. [2] Puri, S. S., & Singh, K. (2017). Design and development of an autonomous firefighting robot. Interna tional Journal of Engineering Research and Applications, 7(10), 29-33. [3] Zhang, T., Zhang, X., & Tang, H. (2019). Design and development of a firefighting robot with wireless transmission. In Proceedings of the 2019 3rd International Conference on Robotics and Intelligent System (pp. 153-157). [4] Mohan, S. B., Gopalakrishnan, R., & Ramesh, N. (2018). A review on robotics applications in firefighting. International Journal of Computer Applications, 181(37), 6-10. [5] Mohd Faudzi, M. F. F., Sulaiman, S. A., Saad, S. B., & Halim, M. S. A. (2021). Fire Fighting Robot with Arduino. In Proceedings of the 2021 IEEE 11th Symposium on Computer Applications & Industrial Electronic"
+  },
+  {
+    "chunk_id": 15,
+    "source": "IJIREEICE.2023.11506.pdf",
+    "text": "A. (2021). Fire Fighting Robot with Arduino. In Proceedings of the 2021 IEEE 11th Symposium on Computer Applications & Industrial Electronics (pp. 260- 263)."
+  }
+]
